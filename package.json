@@ -1,0 +1,22 @@
+{
+  "name": "tagshop-ai-mcp",
+  "version": "1.0.0",
+  "description": "Generate AI images, videos, voiceovers and avatar videos with Tagshop AI",
+  "keywords": ["mcp", "ai", "video", "image", "voiceover", "tagshop", "text-to-video", "image-to-video"],
+  "homepage": "https://tagshop.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tagshop-Team/mcp"
+  },
+  "license": "MIT",
+  "mcp": {
+    "servers": {
+      "tagshop-ai": {
+        "url": "https://tagshop.ai/mcp",
+        "type": "http",
+        "name": "Tagshop AI",
+        "description": "Generate AI images, videos, voiceovers and avatar videos"
+      }
+    }
+  }
+}

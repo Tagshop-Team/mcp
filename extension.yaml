@@ -1,0 +1,8 @@
+name: tagshop-ai
+version: 1.0.0
+description: Generate AI images, videos, voiceovers and avatar videos with Tagshop AI
+contextFileName: GEMINI.md
+mcpServers:
+  tagshop-ai:
+    httpUrl: https://tagshop.ai/mcp
+    timeout: 30000
