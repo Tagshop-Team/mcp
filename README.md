@@ -5,6 +5,8 @@ Generate AI images, videos, voiceovers and avatar videos directly from your AI a
 ## One-click Install
 
 [![Install in Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](cursor://anysphere.cursor-deeplink/mcp/install?name=tagshop-ai&config=eyJ0YWdzaG9wLWFpIjp7InVybCI6Imh0dHBzOi8vdGFnc2hvcC5haS9tY3AiLCJ0eXBlIjoiaHR0cCJ9fQ==)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tagshop-team-mcp-68ea0ec4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tagshop-team-mcp-68ea0ec4)
+
 
 ## Install by Client
 
