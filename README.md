@@ -10,7 +10,7 @@ Generate AI images, videos, voiceovers and avatar videos directly from your AI a
 
 ### Gemini CLI
 ```bash
-gemini extensions install github.com/Tagshop-Team/mcp
+gemini extensions install https://github.com/Tagshop-Team/mcp
 ```
 
 ### Claude Code
